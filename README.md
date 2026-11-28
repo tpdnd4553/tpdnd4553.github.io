@@ -1,21 +1,21 @@
 # tpdnd4553.github.io
 
-프로잭트 1
+Project 1: A Mini Computer and Game Built with a Raspberry Pi
 -
-삼촌의 도움을 받아 라즈베리파이로 작은 컴퓨터를 직접 조립하고, 그 위에서 동작하는 미니게임을 제작했습니다.
+With my uncle's help, I built a small computer from a Raspberry Pi and made a mini game that runs on it.
 
--계기:컴퓨터가 어떻게 동작하는지 직접 눈으로 확인하고 싶어 삼촌과 함께 시작<br>
--내가 한 일:라즈베리파이 세팅 → 운영체제 설치 및 환경 구성 → 미니게임 기획 및 코딩<br>
--배운 점:하드웨어와 소프트웨어가 연결되는 방식, 문제가 생겼을 때 원인을 찾아가는 과정, 혼자서는 막히는 부분을 도움받아 해결하는 방법<br>
+-Motivation:I wanted to see for myself how a computer actually works, so I started the project with my uncle.<br>
+-What I did:Set up the Raspberry Pi → installed the operating system and configured the environment → planned and coded the mini game.<br>
+-What I learned:How hardware and software connect, how to track down the cause when something goes wrong, and how to solve the parts I couldn't do alone by asking for help.<br>
 
-프로잭트 2
+Project 2: "My Club" Website
 -
-웹프로그래밍 수업에서 HTML, CSS, JavaScript, PHP를 활용해 동아리를 소개하는 웹사이트를 만들었습니다.
+In my web programming class, I built a club introduction website using HTML, CSS, JavaScript, and PHP.
 
--사용한 기술:HTML, CSS, JavaScript, PHP<br>
--내가 한 일:<br>
-  -HTML로 페이지 구조 설계<br>
-  -CSS로 레이아웃과 디자인 구성<br>
-  -JavaScript로 동적인 기능 추가<br>
-  -PHP로 서버 측 기능 학습 및 적용<br>
--배운 점: 웹페이지가 구조(HTML) · 디자인(CSS) · 동작(JS) · 서버(PHP)로 나뉘어 협력한다는 것을 이해하게 됨
+-Tech stack:HTML, CSS, JavaScript, PHP<br>
+-What I did:<br>
+  -Designed the page structure with HTML<br>
+  -Built the layout and design with CSS<br>
+  -Added dynamic features with JavaScript<br>
+  -Learned and applied server-side features with PHP<br>
+-What I learned: I came to understand that a web page is made of structure (HTML), design (CSS), behavior (JS), and server (PHP) working together.<br>
